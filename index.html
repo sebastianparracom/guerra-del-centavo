@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Guerra del Centavo</title>
+    <meta name="description" content="Maneja la buseta en la guerra del centavo: recoge pasajeros donde sea, para cuando timbren, tanquea a tiempo y que no te atraquen." />
+    <meta name="theme-color" content="#1b1410" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Guerra del Centavo" />
+    <meta property="og:title" content="Guerra del Centavo" />
+    <meta property="og:description" content="Infinite runner de busetas inspirado en las calles colombianas." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage"><canvas id="c"></canvas></div>
+
+      <div id="hud" hidden>
+        <div class="hud-top">
+          <div class="chip money-box">
+            <span class="lbl">Producido</span>
+            <b id="h-money">$0</b>
+            <i id="h-mult">x1</i>
+          </div>
+          <div class="chip dist-box">
+            <b id="h-dist">0 m</b>
+            <span id="h-kmh">0 km/h</span>
+          </div>
+          <button id="btn-pause" class="chip icon" aria-label="Pausa">❚❚</button>
+        </div>
+        <div class="hud-row">
+          <div class="chip status">
+            <div id="h-latas" class="latas"></div>
+            <div id="h-gasbox" class="gas"><span>⛽</span><div class="gas-track"><div id="h-gas" class="gas-fill"></div></div></div>
+          </div>
+          <div class="chip pax-box"><span class="seat">👥</span><span id="h-pax"><b>0</b>/20</span></div>
+        </div>
+        <div id="parada" class="parada" hidden>
+          <div class="bell">🔔</div>
+          <div class="ptxt"><b>PARADA</b><span id="parada-msg">Oríllese y pare</span></div>
+          <span id="parada-n" class="pn">1</span>
+          <div class="pbar"><i id="parada-bar"></i></div>
+        </div>
+        <div id="fueling" class="fueling" hidden>⛽ Tanqueando…</div>
+        <div id="toasts"></div>
+        <div id="floats"></div>
+        <div id="bubbles"></div>
+      </div>
+
+      <div id="touch" hidden>
+        <button id="t-brake" class="tbtn brake">FRENO</button>
+        <button id="t-horn" class="tbtn horn">PITO</button>
+        <button id="t-gas" class="tbtn gas">GAS</button>
+      </div>
+
+      <section id="menu" class="screen">
+        <div class="card menu-card">
+          <img id="logo" class="logo" alt="" hidden />
+          <h1 class="title"><span>GUERRA</span><small>del</small><span>CENTAVO</span></h1>
+          <p class="lema">Cada pasajero cuenta. Cada centavo también.</p>
+          <button id="btn-play" class="btn primary">¡Arranque!</button>
+          <p id="menu-record" class="record"></p>
+          <ul class="howto">
+            <li><b>Suba gente</b> frenando en el carril derecho: pagan apenas se suben.</li>
+            <li><b>Cuando timbren</b>, oríllese y pare rápido o le descuentan plata.</li>
+            <li><b>Tanquee</b> con el bus vacío o se bajan bravos.</li>
+            <li><b>¡Ojo con la moto!</b> Si la golpea, lo atracan.</li>
+          </ul>
+          <p class="keys desk-only">← → carril · ↑ gas · ↓ freno · Espacio pito · P pausa · M sonido</p>
+          <p class="keys touch-only">Deslice ← → para cambiar de carril · mantenga FRENO o GAS</p>
+          <button id="btn-sound" class="btn small">🔊 Sonido</button>
+        </div>
+      </section>
+
+      <section id="pausa" class="screen" hidden>
+        <div class="card">
+          <h2>Pausa</h2>
+          <button id="btn-resume" class="btn primary">Seguir</button>
+          <button id="btn-sound2" class="btn small">🔊 Sonido</button>
+          <button id="btn-quit" class="btn small">Inicio</button>
+        </div>
+      </section>
+
+      <section id="fin" class="screen" hidden>
+        <div class="ticket">
+          <div class="t-head">
+            <span>EXPRESO LA GUERRA</span>
+            <b>Tiquete del día</b>
+            <small id="t-num">No. 000000</small>
+          </div>
+          <p id="t-razon" class="t-razon"></p>
+          <div class="t-total"><span>Producido</span><b id="t-producido">$0</b></div>
+          <p id="t-record" class="t-record" hidden>¡NUEVO RÉCORD!</p>
+          <dl id="t-rows" class="t-rows"></dl>
+          <div class="t-actions">
+            <button id="btn-again" class="btn primary">Otra vuelta</button>
+            <button id="btn-home" class="btn small">Inicio</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="boot"><div class="boot-bus">🚌</div><p>Prendiendo la buseta…</p></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

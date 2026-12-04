@@ -1,0 +1,38 @@
+{
+ "parada": [
+  "vo-parada-1.mp3",
+  "vo-parada-2.mp3",
+  "vo-parada-3.mp3",
+  "vo-parada-4.mp3",
+  "vo-parada-5.mp3"
+ ],
+ "ayudante": [
+  "vo-ayudante-1.mp3",
+  "vo-ayudante-2.mp3"
+ ],
+ "sobrecupo": [
+  "vo-sobrecupo-1.mp3"
+ ],
+ "tanqueo": [
+  "vo-tanqueo-1.mp3",
+  "vo-tanqueo-2.mp3"
+ ],
+ "atraco": [
+  "vo-atraco-1.mp3"
+ ],
+ "reten": [
+  "vo-reten-1.mp3"
+ ],
+ "musica-rola": [
+  "musica-rola.mp3"
+ ],
+ "musica-cali": [
+  "musica-cali.mp3"
+ ],
+ "musica-paisa": [
+  "musica-paisa.mp3"
+ ],
+ "musica-costa": [
+  "musica-costa.mp3"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pasajero": [
+  "pasajero-0.webp",
+  "pasajero-1.webp",
+  "pasajero-2.webp",
+  "pasajero-3.webp",
+  "pasajero-4.webp",
+  "pasajero-5.webp",
+  "pasajero-6.webp",
+  "pasajero-7.webp"
+ ],
+ "peaton": [
+  "peaton-0.webp",
+  "peaton-1.webp",
+  "peaton-2.webp",
+  "peaton-3.webp",
+  "peaton-4.webp",
+  "peaton-5.webp",
+  "peaton-6.webp",
+  "peaton-7.webp"
+ ],
+ "moto": [
+  "moto.webp"
+ ],
+ "ladrones": [
+  "ladrones.webp"
+ ],
+ "agente": [
+  "agente.webp"
+ ],
+ "pimpina": [
+  "pimpina.webp"
+ ],
+ "fachada-rola": [
+  "fachada-rola-0.webp",
+  "fachada-rola-1.webp",
+  "fachada-rola-2.webp",
+  "fachada-rola-3.webp"
+ ],
+ "fachada-cali": [
+  "fachada-cali-0.webp",
+  "fachada-cali-1.webp",
+  "fachada-cali-2.webp",
+  "fachada-cali-3.webp"
+ ],
+ "fachada-paisa": [
+  "fachada-paisa-0.webp",
+  "fachada-paisa-1.webp",
+  "fachada-paisa-2.webp",
+  "fachada-paisa-3.webp"
+ ],
+ "fachada-costa": [
+  "fachada-costa-0.webp",
+  "fachada-costa-1.webp",
+  "fachada-costa-2.webp",
+  "fachada-costa-3.webp"
+ ]
+}

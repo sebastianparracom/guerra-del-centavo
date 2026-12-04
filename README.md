@@ -4,9 +4,9 @@ Infinite runner de busetas inspirado en las calles de Colombia. Maneje la buseta
 
 Se juega en el navegador, en escritorio y en celular (vertical u horizontal), y se puede instalar como app (PWA).
 
-**▶ Jugar ahora:** https://sebastianparracom.github.io/guerra-del-centavo/
+**▶ Jugar ahora:** https://guerradelcentavo.com
 
-Cada push a `main` se publica solo en GitHub Pages (`.github/workflows/deploy.yml`).
+Cada push a `main` se publica solo en GitHub Pages (`.github/workflows/deploy.yml`), con el dominio guerradelcentavo.com (DNS en Cloudflare).
 
 ## Jugar en local
 
